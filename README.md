@@ -23,9 +23,9 @@ with additions made for comfortable play on modern screens:
   evenly instead of jumping and holding. On the plasma too.
 - **Still softening: easy on the eyes on LED/LCD monitors.** The flash at every
   start and stop is gone. See "Still softening" below.
-- **Dash.** Hold O (or Square, L1, R1) in towns and dungeons: Benjamin walks
-  twice as fast, in whole steps on the grid, and the scrolling stays perfectly
-  even.
+- **Dash.** Benjamin walks twice as fast in towns and dungeons, in whole steps on
+  the grid, and the scrolling stays perfectly even. No button to hold: one switch
+  in the Comfort menu turns it on or off.
 - **Battle fast-forward.** Battles run at 2x (or 3x), with the sound sped up too;
   towns, maps and menus stay at normal speed.
 - **A calm screen.** No Quake shake in battle, no Volcano rumble on the world
@@ -75,8 +75,7 @@ row, Left/Right (or A) changes it, B or Start closes. Changes are saved at once.
 | Whole pixels | Off / **On** | monitor; next start |
 | Camera | Instant / Gentle / **Soft** | |
 | Still soften | Off / Light / **Medium** / Strong | monitor |
-| Dash | **On** / Off | |
-| Dash button | **O (A)** / Square (Y) / L1 (L) / R1 (R) | |
+| Dash | **On** / Off | towns and dungeons |
 | Battle speed | Normal / **2x** / 3x | |
 | Screen shake | **Calm** / Shown | Quake, Volcano rumble |
 | Smooth movers | **On** / Off | |
@@ -87,10 +86,8 @@ row, Left/Right (or A) changes it, B or Start closes. Changes are saved at once.
 On a 60 Hz monitor, set **Pictures/sec** to 60. In TV mode the monitor-only rows are
 greyed out.
 
-**About the dash button:** O is also the game's A button (talk, examine, and the
-claw's wall grip), which still works while you hold it. If you would rather keep
-them apart, pick another button. Square is also Phoebe's auto/manual switch in
-battle.
+**About dash:** there is no button to hold, because every button in this game
+already does something. Turn the Dash row off to walk at the game's own speed.
 
 ## Monitor or TV? One switch
 
