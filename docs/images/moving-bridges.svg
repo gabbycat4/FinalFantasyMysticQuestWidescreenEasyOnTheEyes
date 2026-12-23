@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 372" role="img" aria-label="Line chart: the game moves the bridge one whole pixel every six steps; the port spreads each pixel over the six steps" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>Line chart: the game moves the bridge one whole pixel every six steps; the port spreads each pixel over the six steps</title><rect width="920" height="372" rx="12" fill="#191919"/>
+<text x="28.0" y="38.0" font-size="20" fill="#f2f2f0" text-anchor="start" font-weight="600">The moving bridges: the same way, without the ticks</text>
+<text x="28.0" y="62.0" font-size="14" fill="#a8a7a2" text-anchor="start" font-weight="400">Where the pattern of a bridge is, over 40 game steps (two thirds of a second).</text>
+<line x1="78.0" y1="302.0" x2="878.0" y2="302.0" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="307.0" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">0</text>
+<line x1="78.0" y1="250.6" x2="878.0" y2="250.6" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="255.6" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">2</text>
+<line x1="78.0" y1="199.1" x2="878.0" y2="199.1" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="204.1" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">4</text>
+<line x1="78.0" y1="147.7" x2="878.0" y2="147.7" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="152.7" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">6</text>
+<text x="78.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">0</text>
+<text x="198.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">6</text>
+<text x="318.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">12</text>
+<text x="438.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">18</text>
+<text x="558.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">24</text>
+<text x="678.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">30</text>
+<text x="798.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">36</text>
+<text x="478.0" y="348.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">game steps</text>
+<text x="78.0" y="110.0" font-size="13" fill="#a8a7a2" text-anchor="start" font-weight="400">pixels moved</text>
+<polyline points="78.0,302.0 98.0,302.0 98.0,302.0 118.0,302.0 118.0,302.0 138.0,302.0 138.0,302.0 158.0,302.0 158.0,302.0 178.0,302.0 178.0,302.0 198.0,302.0 198.0,276.3 218.0,276.3 218.0,276.3 238.0,276.3 238.0,276.3 258.0,276.3 258.0,276.3 278.0,276.3 278.0,276.3 298.0,276.3 298.0,276.3 318.0,276.3 318.0,250.6 338.0,250.6 338.0,250.6 358.0,250.6 358.0,250.6 378.0,250.6 378.0,250.6 398.0,250.6 398.0,250.6 418.0,250.6 418.0,250.6 438.0,250.6 438.0,224.9 458.0,224.9 458.0,224.9 478.0,224.9 478.0,224.9 498.0,224.9 498.0,224.9 518.0,224.9 518.0,224.9 538.0,224.9 538.0,224.9 558.0,224.9 558.0,199.1 578.0,199.1 578.0,199.1 598.0,199.1 598.0,199.1 618.0,199.1 618.0,199.1 638.0,199.1 638.0,199.1 658.0,199.1 658.0,199.1 678.0,199.1 678.0,173.4 698.0,173.4 698.0,173.4 718.0,173.4 718.0,173.4 738.0,173.4 738.0,173.4 758.0,173.4 758.0,173.4 778.0,173.4 778.0,173.4 798.0,173.4 798.0,147.7 818.0,147.7 818.0,147.7 838.0,147.7 838.0,147.7 858.0,147.7 858.0,147.7 878.0,147.7 878.0,147.7" fill="none" stroke="#d28e05" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="198.0,302.0 218.0,297.7 238.0,293.4 258.0,289.1 278.0,284.9 298.0,280.6 318.0,276.3 338.0,272.0 358.0,267.7 378.0,263.4 398.0,259.1 418.0,254.9 438.0,250.6 458.0,246.3 478.0,242.0 498.0,237.7 518.0,233.4 538.0,229.1 558.0,224.9 578.0,220.6 598.0,216.3 618.0,212.0 638.0,207.7 658.0,203.4 678.0,199.1 698.0,194.9 718.0,190.6 738.0,186.3 758.0,182.0 778.0,177.7 798.0,173.4 818.0,169.1 838.0,164.9 858.0,160.6 878.0,156.3" fill="none" stroke="#338ced" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="28.0" y1="87.0" x2="50.0" y2="87.0" stroke="#d28e05" stroke-width="3"/>
+<text x="58.0" y="92.0" font-size="14" fill="#f2f2f0" text-anchor="start" font-weight="400">the game</text>
+<line x1="134.8" y1="87.0" x2="156.8" y2="87.0" stroke="#338ced" stroke-width="3"/>
+<text x="164.8" y="92.0" font-size="14" fill="#f2f2f0" text-anchor="start" font-weight="400">shown</text>
+</svg>

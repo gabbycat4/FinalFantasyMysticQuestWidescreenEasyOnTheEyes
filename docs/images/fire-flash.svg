@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 372" role="img" aria-label="Line chart: red rises from zero to 31 and falls again, over and over; with Fire flash off it stays at zero" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>Line chart: red rises from zero to 31 and falls again, over and over; with Fire flash off it stays at zero</title><rect width="920" height="372" rx="12" fill="#191919"/>
+<text x="28.0" y="38.0" font-size="20" fill="#f2f2f0" text-anchor="start" font-weight="600">The Fire spell: a second of red, or none</text>
+<text x="28.0" y="62.0" font-size="14" fill="#a8a7a2" text-anchor="start" font-weight="400">How much red is laid over the whole background while the flames burn. From the game’s own numbers.</text>
+<line x1="78.0" y1="302.0" x2="878.0" y2="302.0" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="307.0" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">0</text>
+<line x1="78.0" y1="250.6" x2="878.0" y2="250.6" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="255.6" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">10</text>
+<line x1="78.0" y1="199.1" x2="878.0" y2="199.1" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="204.1" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">20</text>
+<line x1="78.0" y1="142.6" x2="878.0" y2="142.6" stroke="#303030" stroke-width="1"/>
+<text x="68.0" y="147.6" font-size="13" fill="#a8a7a2" text-anchor="end" font-weight="400">31</text>
+<text x="78.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">0.0 s</text>
+<text x="278.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">0.5 s</text>
+<text x="478.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">1.0 s</text>
+<text x="678.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">1.6 s</text>
+<text x="878.0" y="324.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">2.1 s</text>
+<text x="478.0" y="348.0" font-size="13" fill="#a8a7a2" text-anchor="middle" font-weight="400">time</text>
+<text x="78.0" y="110.0" font-size="13" fill="#a8a7a2" text-anchor="start" font-weight="400">red added (0 to 31)</text>
+<polyline points="78.0,302.0 84.5,296.9 90.9,291.7 97.4,286.6 103.8,281.4 110.3,276.3 116.7,271.1 123.2,266.0 129.6,260.9 136.1,255.7 142.5,250.6 149.0,245.4 155.4,240.3 161.9,235.1 168.3,230.0 174.8,224.9 181.2,219.7 187.7,214.6 194.1,209.4 200.6,204.3 207.0,199.1 213.5,194.0 219.9,188.9 226.4,183.7 232.8,178.6 239.3,173.4 245.7,168.3 252.2,163.1 258.6,158.0 265.1,152.9 271.5,147.7 278.0,142.6 284.5,147.7 290.9,152.9 297.4,158.0 303.8,163.1 310.3,168.3 316.7,173.4 323.2,178.6 329.6,183.7 336.1,188.9 342.5,194.0 349.0,199.1 355.4,204.3 361.9,209.4 368.3,214.6 374.8,219.7 381.2,224.9 387.7,230.0 394.1,235.1 400.6,240.3 407.0,245.4 413.5,250.6 419.9,255.7 426.4,260.9 432.8,266.0 439.3,271.1 445.7,276.3 452.2,281.4 458.6,286.6 465.1,291.7 471.5,296.9 478.0,302.0 484.5,296.9 490.9,291.7 497.4,286.6 503.8,281.4 510.3,276.3 516.7,271.1 523.2,266.0 529.6,260.9 536.1,255.7 542.5,250.6 549.0,245.4 555.4,240.3 561.9,235.1 568.3,230.0 574.8,224.9 581.2,219.7 587.7,214.6 594.1,209.4 600.6,204.3 607.0,199.1 613.5,194.0 619.9,188.9 626.4,183.7 632.8,178.6 639.3,173.4 645.7,168.3 652.2,163.1 658.6,158.0 665.1,152.9 671.5,147.7 678.0,142.6 684.5,147.7 690.9,152.9 697.4,158.0 703.8,163.1 710.3,168.3 716.7,173.4 723.2,178.6 729.6,183.7 736.1,188.9 742.5,194.0 749.0,199.1 755.4,204.3 761.9,209.4 768.3,214.6 774.8,219.7 781.2,224.9 787.7,230.0 794.1,235.1 800.6,240.3 807.0,245.4 813.5,250.6 819.9,255.7 826.4,260.9 832.8,266.0 839.3,271.1 845.7,276.3 852.2,281.4 858.6,286.6 865.1,291.7 871.5,296.9 878.0,302.0" fill="none" stroke="#d28e05" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.0,302.0 878.0,302.0" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="28.0" y1="87.0" x2="50.0" y2="87.0" stroke="#d28e05" stroke-width="3"/>
+<text x="58.0" y="92.0" font-size="14" fill="#f2f2f0" text-anchor="start" font-weight="400">original</text>
+<line x1="134.8" y1="87.0" x2="156.8" y2="87.0" stroke="#338ced" stroke-width="3"/>
+<text x="164.8" y="92.0" font-size="14" fill="#f2f2f0" text-anchor="start" font-weight="400">Fire flash: Off</text>
+</svg>
