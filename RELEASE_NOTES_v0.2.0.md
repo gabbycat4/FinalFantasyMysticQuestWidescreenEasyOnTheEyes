@@ -1,4 +1,4 @@
-**Final Fantasy Mystic Quest: Easy on the Eyes** for Linux (AppImage). Bring your own ROM of *Final Fantasy - Mystic Quest* (USA).
+**Final Fantasy Mystic Quest: Widescreen, Easy on the Eyes** for Linux (AppImage). Bring your own ROM of *Final Fantasy - Mystic Quest* (USA).
 
 **New: widescreen**
 - 16:9 for the world map, towns, dungeons and battles: more of the game at the sides, not a stretched picture
@@ -21,4 +21,4 @@
 - Tested on a Ryzen 7 2700 with an RX 6600 at 240 Hz, and on an i5-4670K with a 60 Hz plasma TV.
 - Needs a recent Linux with glibc 2.43 or newer, such as up-to-date Arch, CachyOS or Fedora 44. No Windows build: it could not be tested.
 
-The [README](https://github.com/gabbycat4/FinalFantasyMysticQuestRecomp#readme) explains how every trick works, now with pictures.
+The [README](https://github.com/gabbycat4/FinalFantasyMysticQuestWidescreenEasyOnTheEyes#readme) explains how every trick works, now with pictures.

@@ -1,4 +1,4 @@
-# Final Fantasy Mystic Quest: Easy on the Eyes
+# Final Fantasy Mystic Quest: Widescreen, Easy on the Eyes
 
 **The Super Nintendo's Mystic Quest, rebuilt as a native Linux program for people whose eyes notice everything.**
 
